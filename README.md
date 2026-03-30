@@ -13,7 +13,7 @@ The goal of this project is to build a classification model that predicts whethe
 ## Dataset
 * Source [kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset/data)
 * Target variable: `stroke` (0 = no stroke, 1 = stroke)
-* The dataset is **highly imbalanced**, which makes the problem more challenging
+* The dataset is **highly imbalanced**, which makes the problem more challenging, SMOTE (Synthetic Minority Oversampling Technique) applied
 
 ![](./img/target.png)
 
