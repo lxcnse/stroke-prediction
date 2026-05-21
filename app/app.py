@@ -1,15 +1,19 @@
 import streamlit as st
 import pandas as pd
+from pathlib import Path
 import joblib
 
 st.set_page_config(page_title="Stroke Prediction App", page_icon="🧠", layout="centered")
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODEL_DIR = BASE_DIR / "models"
 
 
 @st.cache_resource
 def load_models():
     """Loads the model and scaler into cache only once on app startup."""
-    model = joblib.load("../models/logistic_regression.pkl")
-    scaler = joblib.load("../models/scaler.pkl")
+    model = joblib.load(MODEL_DIR / "logistic_regression.pkl")
+    scaler = joblib.load(MODEL_DIR / "scaler.pkl")
     return model, scaler
 
 model, scaler = load_models()
