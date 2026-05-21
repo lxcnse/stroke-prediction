@@ -3,6 +3,7 @@
 Machine Learning project for predicting the risk of stroke based on patient health data.
 The project includes data preprocessing, model comparison, hyperparameter tuning, and deployment with Streamlit.
 
+[Demo](https://stroke-prediction-p9fwau7wappu8xnzgwvejlq.streamlit.app/)
 
 ## Problem
 
